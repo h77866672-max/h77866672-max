@@ -20,8 +20,6 @@ Building end-to-end predictive models, analytics pipelines, and data-driven appl
 ### 🛠️ Tech Stack & Tools
 
 
-## 💻 Tech Stack
-
 
 
 | Domain | Technologies |
