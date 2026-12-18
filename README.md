@@ -17,10 +17,13 @@ Domain	Technologies
 
 Languages
 	Python, SQL, HTML5, CSS3
+	
 Data Science & ML
 	Pandas, NumPy, Scikit-Learn, LightGBM, Statsmodels
+	
 Visualization & BI
 	Tableau, Matplotlib, Seaborn, Plotly
+	
 Databases & Tools
 	MySQL, Jupyter Notebook, Streamlit, Git, GitHub
 
