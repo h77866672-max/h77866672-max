@@ -13,8 +13,6 @@ Aspiring Data Scientist & AI/ML Developer | Building end-to-end predictive model
 🛠️ Tech Stack & Tools
 
 
-Domain	Technologies
-
 | Domain | Technologies |
 | :--- | :--- |
 | **Languages** | ![Python](https://shields.io) ![SQL](https://shields.io) ![HTML5](https://shields.io) ![CSS3](https://shields.io) |
