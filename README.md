@@ -24,10 +24,10 @@ Building end-to-end predictive models, analytics pipelines, and data-driven appl
 
 | Domain | Technologies |
 | :--- | :--- |
-| **Languages** | ![Python](./badges/python.svg) ![C++](./badges/cpp.svg) ![SQL](./badges/sql.png) ![HTML5](./badges/html5.svg) ![CSS3](./badges/css3.svg) |
-| **Data Science & ML** | ![Pandas](./badges/pandas.svg) ![NumPy](./badges/numpy.svg) ![Scikit-Learn](./badges/scikit-learn.png) ![LightGBM](./badges/lightgbm.png) ![Statsmodels](./badges/statsmodels.png) |
-| **Visualization & BI** | ![Tableau](./badges/tableau.png) ![Matplotlib](./badges/matplotlib.svg) ![Seaborn](./badges/seaborn.svg) ![Plotly](./badges/plotly.svg) |
-| **Databases & Tools** | ![MySQL](./badges/mysql.svg) ![Jupyter](./badges/jupyter.svg) ![Streamlit](./badges/streamlit.svg) ![Git](./badges/git.svg) ![GitHub](./badges/github.svg) |
+| **Languages** | ![Python](./badges3/python.svg) ![C++](./badges3/cpp.svg) ![SQL](./badges3/sql.png) ![HTML5](./badges3/html5.svg) ![CSS3](./badges3/css3.svg) |
+| **Data Science & ML** | ![Pandas](./badges3/pandas.svg) ![NumPy](./badges3/numpy.svg) ![Scikit-Learn](./badges3/scikit-learn.png) ![LightGBM](./badges3/lightgbm.png) ![Statsmodels](./badges3/statsmodels.png) |
+| **Visualization & BI** | ![Tableau](./badges3/tableau.png) ![Matplotlib](./badges3/matplotlib.svg) ![Seaborn](./badges3/seaborn.svg) ![Plotly](./badges3/plotly.svg) |
+| **Databases & Tools** | ![MySQL](./badges3/mysql.svg) ![Jupyter](./badges3/jupyter.svg) ![Streamlit](./badges3/streamlit.svg) ![Git](./badges3/git.svg) ![GitHub](./badges3/github.svg) |
 
 
 
