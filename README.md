@@ -21,10 +21,10 @@ Building end-to-end predictive models, analytics pipelines, and data-driven appl
 
 | Domain | Technologies |
 | :--- | :--- |
-| **Languages** | ![Python](https://shields.io) ![C++](https://shields.io) ![SQL](https://shields.io) ![HTML5](https://shields.io) ![CSS3](https://shields.io) |
-| **Data Science & ML** | ![Pandas](https://shields.io) ![NumPy](https://shields.io) ![Scikit-Learn](https://shields.io) ![LightGBM](https://shields.io) ![Statsmodels](https://shields.io) |
-| **Visualization & BI** | ![Tableau](https://shields.io) ![Matplotlib](https://shields.io) ![Seaborn](https://shields.io) ![Plotly](https://shields.io) |
-| **Databases & Tools** | ![MySQL](https://shields.io) ![Jupyter](https://shields.io) ![Streamlit](https://shields.io) ![Git](https://shields.io) ![GitHub](https://shields.io) |
+| **Languages** | ![Python](./badges/python.svg) ![C++](./badges/cpp.svg) ![SQL](./badges/sql.svg) ![HTML5](./badges/html5.svg) ![CSS3](./badges/css3.svg) |
+| **Data Science & ML** | ![Pandas](./badges/pandas.svg) ![NumPy](./badges/numpy.svg) ![Scikit-Learn](./badges/scikit-learn.svg) ![LightGBM](./badges/lightgbm.svg) ![Statsmodels](./badges/statsmodels.svg) |
+| **Visualization & BI** | ![Tableau](./badges/tableau.svg) ![Matplotlib](./badges/matplotlib.svg) ![Seaborn](./badges/seaborn.svg) ![Plotly](./badges/plotly.svg) |
+| **Databases & Tools** | ![MySQL](./badges/mysql.svg) ![Jupyter](./badges/jupyter.svg) ![Streamlit](./badges/streamlit.svg) ![Git](./badges/git.svg) ![GitHub](./badges/github.svg) |
 
 ---
 
