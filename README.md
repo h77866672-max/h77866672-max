@@ -26,8 +26,8 @@ Building end-to-end predictive models, analytics pipelines, and data-driven appl
 | :--- | :--- |
 | **Languages** | ![Python](./badges/python.svg) ![C++](./badges/cpp.svg) ![SQL](./badges/sql.png) ![HTML5](./badges/html5.svg) ![CSS3](./badges/css3.svg) |
 | **Data Science & ML** | ![Pandas](./badges/pandas.svg) ![NumPy](./badges/numpy.svg) ![Scikit-Learn](./badges/scikit-learn.png) ![LightGBM](./badges/lightgbm.png) ![Statsmodels](./badges/statsmodels.png) |
-| **Visualization & BI** | ![Tableau](./badges/tableau.png) ![Matplotlib](./badges/matplotlib.png) ![Seaborn](./badges/seaborn.png) ![Plotly](./badges/plotly.png) |
-| **Databases & Tools** | ![MySQL](./badges/mysql.png) ![Jupyter](./badges/jupyter.png) ![Streamlit](./badges/streamlit.png) ![Git](./badges/git.svg) ![GitHub](./badges/github.svg) |
+| **Visualization & BI** | ![Tableau](./badges/tableau.png) ![Matplotlib](./badges/matplotlib.svg) ![Seaborn](./badges/seaborn.svg) ![Plotly](./badges/plotly.svg) |
+| **Databases & Tools** | ![MySQL](./badges/mysql.svg) ![Jupyter](./badges/jupyter.svg) ![Streamlit](./badges/streamlit.svg) ![Git](./badges/git.svg) ![GitHub](./badges/github.svg) |
 
 
 
