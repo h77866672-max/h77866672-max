@@ -42,7 +42,9 @@ Databases & Tools
 📫 Connect With Me
 
 • GitHub: @h77866672-max
+
 • LinkedIn: [https://www.linkedin.com/in/himanshu-goyal-01774b378]
+
 • Email: [h77866672@gmail.com]
 
 <!--
