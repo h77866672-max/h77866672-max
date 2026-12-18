@@ -19,12 +19,16 @@ Building end-to-end predictive models, analytics pipelines, and data-driven appl
 
 ### 🛠️ Tech Stack & Tools
 
+
+## 💻 Tech Stack
+
 | Domain | Technologies |
 | :--- | :--- |
 | **Languages** | ![Python](./badges/python.png) ![C++](./badges/cpp.png) ![SQL](./badges/sql.png) ![HTML5](./badges/html5.png) ![CSS3](./badges/css3.png) |
 | **Data Science & ML** | ![Pandas](./badges/pandas.png) ![NumPy](./badges/numpy.png) ![Scikit-Learn](./badges/scikit-learn.png) ![LightGBM](./badges/lightgbm.png) ![Statsmodels](./badges/statsmodels.png) |
 | **Visualization & BI** | ![Tableau](./badges/tableau.png) ![Matplotlib](./badges/matplotlib.png) ![Seaborn](./badges/seaborn.png) ![Plotly](./badges/plotly.png) |
 | **Databases & Tools** | ![MySQL](./badges/mysql.png) ![Jupyter](./badges/jupyter.png) ![Streamlit](./badges/streamlit.png) ![Git](./badges/git.png) ![GitHub](./badges/github.png) |
+
 
 ---
 
