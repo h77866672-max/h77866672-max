@@ -42,8 +42,8 @@ Databases & Tools
 📫 Connect With Me
 
 • GitHub: @h77866672-max
-• LinkedIn: [Add Your LinkedIn URL]
-• Email: [Add Your Email Address]
+• LinkedIn: [https://www.linkedin.com/in/himanshu-goyal-01774b378]
+• Email: [h77866672@gmail.com]
 
 <!--
 **h77866672-max/h77866672-max** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
