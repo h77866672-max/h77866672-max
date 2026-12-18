@@ -43,8 +43,8 @@ Building end-to-end predictive models, analytics pipelines, and data-driven appl
 
 ### 📈 GitHub Activity
 
-![GitHub Stats]
-![Top Languages]
+* **[GitHub Stats]**
+* **[Top Languages]**
 
 ---
 
