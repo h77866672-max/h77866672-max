@@ -15,18 +15,12 @@ Aspiring Data Scientist & AI/ML Developer | Building end-to-end predictive model
 
 Domain	Technologies
 
-Languages
-	Python, SQL, HTML5, CSS3
-	
-Data Science & ML
-	Pandas, NumPy, Scikit-Learn, LightGBM, Statsmodels
-	
-Visualization & BI
-	Tableau, Matplotlib, Seaborn, Plotly
-	
-Databases & Tools
-	MySQL, Jupyter Notebook, Streamlit, Git, GitHub
-
+| Domain | Technologies |
+| :--- | :--- |
+| **Languages** | ![Python](https://shields.io) ![SQL](https://shields.io) ![HTML5](https://shields.io) ![CSS3](https://shields.io) |
+| **Data Science & ML** | ![Pandas](https://shields.io) ![NumPy](https://shields.io) ![Scikit-Learn](https://shields.io) ![LightGBM](https://shields.io) ![Statsmodels](https://shields.io) |
+| **Visualization & BI** | ![Tableau](https://shields.io) ![Matplotlib](https://shields.io) ![Seaborn](https://shields.io) ![Plotly](https://shields.io) |
+| **Databases & Tools** | ![MySQL](https://shields.io) ![Jupyter](https://shields.io) ![Streamlit](https://shields.io) ![Git](https://shields.io) ![GitHub](https://shields.io) |
 
 
 📌 Featured Projects
