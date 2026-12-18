@@ -14,6 +14,7 @@ Aspiring Data Scientist & AI/ML Developer | Building end-to-end predictive model
 
 
 Domain	Technologies
+
 Languages
 	Python, SQL, HTML5, CSS3
 Data Science & ML
@@ -22,6 +23,7 @@ Visualization & BI
 	Tableau, Matplotlib, Seaborn, Plotly
 Databases & Tools
 	MySQL, Jupyter Notebook, Streamlit, Git, GitHub
+
 
 
 📌 Featured Projects
